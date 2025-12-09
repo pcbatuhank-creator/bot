@@ -1,4 +1,8 @@
-*.mp4
+venv/
+*.pickle
+.env
+client_secret.json
+users.db
+__pycache__/
 *.mp4
 dist/
-*.app
