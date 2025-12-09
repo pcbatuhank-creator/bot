@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Panel</title>
+<style>
+body {
+  background:black;
+  color:#00ff99;
+  font-family:Arial;
+  text-align:center;
+  padding-top:80px;
+}
+
+h1 {
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #888;
+  margin-bottom: 30px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid #00ff99;
+  font-size: 12px;
+  margin-left: 8px;
+}
+
+button {
+  padding:15px 40px;
+  font-size:22px;
+  background:#00ff99;
+  border:none;
+  cursor:pointer;
+}
+
+#durum {
+  margin-top: 20px;
+  font-size: 16px;
+}
+</style>
+</head>
+<body>
+
+<h1>🚀 SALAMANDRA RECORDS PANEL</h1>
+
+<div class="subtitle">
+  Kullanıcı: <strong>{{ username }}</strong>
+  <span class="badge">PAKET: {{ plan|upper }}</span>
+</div>
+
+<button onclick="baslat()">BOTU BAŞLAT</button>
+
+<p id="durum"></p>
+
+<script>
+function baslat() {
+  fetch("/start", { method: "POST" })
+    .then(r => r.json())
+    .then(data => {
+      document.getElementById("durum").innerText = data.status;
+    })
+    .catch(err => {
+      document.getElementById("durum").innerText = "Bir hata oluştu ❌";
+    });
+}
+</script>
+
+</body>
+</html>

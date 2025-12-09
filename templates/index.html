@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>SALAMANDRA RECORDS - WEB PANEL</title>
+    <style>
+        body {
+            background: black;
+            color: #00ff99;
+            font-family: Arial;
+            text-align: center;
+            padding-top: 120px;
+        }
+
+        button {
+            background: #00ff99;
+            border: none;
+            padding: 15px 40px;
+            font-size: 22px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🚀 SALAMANDRA RECORDS</h1>
+    <h2>YT BOT WEB PANEL</h2>
+
+    <button onclick="baslat()">BOTU BAŞLAT</button>
+
+    <p id="durum"></p>
+
+<script>
+function baslat() {
+    fetch("/start", { method: "POST" })
+    .then(r => r.json())
+    .then(data => {
+        document.getElementById("durum").innerText = data.status;
+    });
+}
+</script>
+
+</body>
+</html>

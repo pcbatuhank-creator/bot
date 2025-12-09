@@ -1,0 +1,235 @@
+2025-12-09 00:49:10 | PROGRAM BAŞLADI
+2025-12-09 00:49:10 | YouTube giriş başlatıldı
+2025-12-09 00:49:10 | YouTube giriş başarılı
+2025-12-09 00:49:14 | MP3 İNDİRİLMEYE BAŞLADI
+2025-12-09 00:49:22 | PROGRAM BAŞLADI
+2025-12-09 00:49:22 | YouTube giriş başlatıldı
+2025-12-09 00:49:22 | YouTube giriş başarılı
+2025-12-09 00:49:44 | PROGRAM BAŞLADI
+2025-12-09 00:49:44 | YouTube giriş başlatıldı
+2025-12-09 00:49:44 | YouTube giriş başarılı
+2025-12-09 00:50:18 | PROGRAM BAŞLADI
+2025-12-09 00:50:18 | YouTube giriş başlatıldı
+2025-12-09 00:50:18 | YouTube giriş başarılı
+2025-12-09 00:50:29 | MP3 İNDİRİLMEYE BAŞLADI
+2025-12-09 00:50:36 | MP3 HAZIR
+2025-12-09 00:50:36 | KAPAK OLUŞTURULUYOR: TABOO
+2025-12-09 00:50:37 | KAPAK HAZIR
+2025-12-09 00:50:37 | MP4 OLUŞTURULUYOR
+2025-12-09 00:50:41 | MP4 HAZIR
+2025-12-09 00:50:42 | ATLANDI: Don Omar - Taboo (Maty DJ Afro House Remix)
+2025-12-09 00:50:42 | GEÇİCİ DOSYALAR TEMİZLENDİ
+2025-12-09 00:50:42 | MP3 İNDİRİLMEYE BAŞLADI
+2025-12-09 00:50:48 | MP3 HAZIR
+2025-12-09 00:50:48 | KAPAK OLUŞTURULUYOR: HEY HEY
+2025-12-09 00:50:49 | KAPAK HAZIR
+2025-12-09 00:50:49 | MP4 OLUŞTURULUYOR
+2025-12-09 00:50:52 | MP4 HAZIR
+2025-12-09 00:50:52 | ATLANDI: Dennis Ferrer - Hey Hey (Metty & MFK Remix)
+2025-12-09 00:50:52 | GEÇİCİ DOSYALAR TEMİZLENDİ
+2025-12-09 00:52:37 | MP3 İNDİRİLMEYE BAŞLADI
+2025-12-09 00:52:44 | MP3 HAZIR
+2025-12-09 00:52:44 | KAPAK OLUŞTURULUYOR: TABOO
+2025-12-09 00:52:45 | KAPAK HAZIR
+2025-12-09 00:52:45 | MP4 OLUŞTURULUYOR
+2025-12-09 00:52:49 | MP4 HAZIR
+2025-12-09 00:52:49 | ATLANDI: Don Omar - Taboo (Maty DJ Afro House Remix)
+2025-12-09 00:52:49 | GEÇİCİ DOSYALAR TEMİZLENDİ
+2025-12-09 00:52:49 | MP3 İNDİRİLMEYE BAŞLADI
+2025-12-09 00:52:55 | MP3 HAZIR
+2025-12-09 00:52:55 | KAPAK OLUŞTURULUYOR: HEY HEY
+2025-12-09 00:52:56 | KAPAK HAZIR
+2025-12-09 00:52:56 | MP4 OLUŞTURULUYOR
+2025-12-09 00:52:59 | MP4 HAZIR
+2025-12-09 00:52:59 | PROGRAM BAŞLADI
+2025-12-09 00:52:59 | YouTube giriş başlatıldı
+2025-12-09 00:52:59 | YouTube giriş başarılı
+2025-12-09 00:52:59 | ATLANDI: Dennis Ferrer - Hey Hey (Metty & MFK Remix)
+2025-12-09 00:52:59 | GEÇİCİ DOSYALAR TEMİZLENDİ
+2025-12-09 00:53:07 | MP3 İNDİRİLMEYE BAŞLADI
+2025-12-09 00:53:13 | MP3 HAZIR
+2025-12-09 00:53:13 | KAPAK OLUŞTURULUYOR: TABOO
+2025-12-09 00:53:14 | KAPAK HAZIR
+2025-12-09 00:53:14 | MP4 OLUŞTURULUYOR
+2025-12-09 00:53:18 | MP4 HAZIR
+2025-12-09 00:53:19 | ATLANDI: Don Omar - Taboo (Maty DJ Afro House Remix)
+2025-12-09 00:53:19 | GEÇİCİ DOSYALAR TEMİZLENDİ
+2025-12-09 00:53:19 | MP3 İNDİRİLMEYE BAŞLADI
+2025-12-09 00:53:24 | MP3 HAZIR
+2025-12-09 00:53:24 | KAPAK OLUŞTURULUYOR: HEY HEY
+2025-12-09 00:53:25 | KAPAK HAZIR
+2025-12-09 00:53:25 | MP4 OLUŞTURULUYOR
+2025-12-09 00:53:28 | MP4 HAZIR
+2025-12-09 00:53:28 | ATLANDI: Dennis Ferrer - Hey Hey (Metty & MFK Remix)
+2025-12-09 00:53:28 | GEÇİCİ DOSYALAR TEMİZLENDİ
+2025-12-09 00:53:45 | MP3 İNDİRİLMEYE BAŞLADI
+2025-12-09 00:53:53 | MP3 HAZIR
+2025-12-09 00:53:53 | KAPAK OLUŞTURULUYOR: TABOO
+2025-12-09 00:53:54 | KAPAK HAZIR
+2025-12-09 00:53:54 | MP4 OLUŞTURULUYOR
+2025-12-09 00:53:58 | MP4 HAZIR
+2025-12-09 00:53:58 | ATLANDI: Don Omar - Taboo (Maty DJ Afro House Remix)
+2025-12-09 00:53:58 | GEÇİCİ DOSYALAR TEMİZLENDİ
+2025-12-09 00:53:58 | MP3 İNDİRİLMEYE BAŞLADI
+2025-12-09 00:54:04 | MP3 HAZIR
+2025-12-09 00:54:04 | KAPAK OLUŞTURULUYOR: HEY HEY
+2025-12-09 00:54:05 | KAPAK HAZIR
+2025-12-09 00:54:05 | MP4 OLUŞTURULUYOR
+2025-12-09 00:54:08 | MP4 HAZIR
+2025-12-09 00:54:08 | ATLANDI: Dennis Ferrer - Hey Hey (Metty & MFK Remix)
+2025-12-09 00:54:08 | GEÇİCİ DOSYALAR TEMİZLENDİ
+2025-12-09 00:59:17 | PROGRAM BAŞLADI
+2025-12-09 00:59:17 | YouTube giriş başlatıldı
+2025-12-09 00:59:17 | YouTube giriş başarılı
+2025-12-09 01:02:33 | PROGRAM BAŞLADI
+2025-12-09 01:02:33 | YouTube giriş başlatıldı
+2025-12-09 01:02:33 | YouTube giriş başarılı
+2025-12-09 01:02:55 | KANALDA VAR PAS: Don Omar - Taboo (Maty DJ Afro House Remix)
+2025-12-09 01:02:58 | KANALDA VAR PAS: Dennis Ferrer - Hey Hey (Metty & MFK Remix)
+2025-12-09 01:03:09 | HATA: MP4 OLUŞMADI
+2025-12-09 01:03:09 | GEÇİCİ DOSYALAR TEMİZLENDİ
+2025-12-09 01:05:38.288371 | PROGRAM BAŞLADI
+2025-12-09 01:11:49.905103 | PROGRAM BAŞLADI
+2025-12-09 01:15:53.517508 | PROGRAM BAŞLADI
+2025-12-09 01:15:53.517734 | YouTube giriş başlatıldı
+2025-12-09 01:15:53.518277 | YouTube giriş başarılı
+2025-12-09 01:16:12.179438 | KANALDA VAR PAS: Don Omar - Taboo (Maty DJ Afro House Remix)
+2025-12-09 01:16:16.824982 | KANALDA VAR PAS: Dennis Ferrer - Hey Hey (Metty & MFK Remix)
+2025-12-09 01:16:24.954485 | MP3 İNDİ: Reynmen - Çatma Yarim (Official Backstage Video)
+2025-12-09 01:16:25.746174 | KAPAK OLUŞTU: ÇATMA YARIM
+2025-12-09 01:16:26.461478 | HATA: MP3 YOK
+2025-12-09 01:16:26.462067 | MP4 HATASI → ATLANDI: Reynmen - Çatma Yarim (Official Backstage Video)
+2025-12-09 01:16:26.462374 | GEÇİCİ DOSYALAR TEMİZLENDİ
+2025-12-09 01:19:19.484279 | PROGRAM BAŞLADI
+2025-12-09 01:19:59.208154 | PAS: Don Omar - Taboo (Maty DJ Afro House Remix)
+2025-12-09 01:20:03.974434 | PAS: Dennis Ferrer - Hey Hey (Metty & MFK Remix)
+2025-12-09 01:20:15.199331 | MP3 BAŞARIYLA OLUŞTU: Derya Bedavacı - Seni Seven Kimdi
+2025-12-09 01:25:29 | PROGRAM BAŞLADI
+2025-12-09 01:25:29 | YouTube giriş başlatıldı
+2025-12-09 01:25:29 | YouTube giriş başarılı
+2025-12-09 01:25:43 | PLAYLIST SKIP – KANALDA VAR: Don Omar - Taboo (Maty DJ Afro House Remix)
+2025-12-09 01:25:44 | PLAYLIST SKIP – KANALDA VAR: Dennis Ferrer - Hey Hey (Metty & MFK Remix)
+2025-12-09 01:25:47 | MP3 İNDİRİLMEYE BAŞLADI
+2025-12-09 01:25:52 | MP3 HAZIR
+2025-12-09 01:25:52 | KAPAK OLUŞTURULUYOR: SENI SEVEN KIMDI
+2025-12-09 01:25:53 | KAPAK HAZIR
+2025-12-09 01:25:53 | MP4 OLUŞTURULUYOR
+2025-12-09 01:25:57 | MP4 HAZIR
+2025-12-09 01:25:57 | YÜKLEME BAŞLADI: Derya Bedavacı - Seni Seven Kimdi
+2025-12-09 01:26:28 | PROGRAM BAŞLADI
+2025-12-09 01:26:28 | YouTube giriş başlatıldı
+2025-12-09 01:26:28 | YouTube giriş başarılı
+2025-12-09 01:27:16 | MP3 İNDİRİLMEYE BAŞLADI
+2025-12-09 01:27:23 | MP3 HAZIR
+2025-12-09 01:27:23 | KAPAK OLUŞTURULUYOR: LET THE GROOVE GET IN
+2025-12-09 01:27:24 | KAPAK HAZIR
+2025-12-09 01:27:24 | MP4 OLUŞTURULUYOR
+2025-12-09 01:27:28 | MP4 HAZIR
+2025-12-09 01:27:28 | YÜKLEME BAŞLADI: Justin Timberlake - Let The Groove Get In (WINTERKIND Afro House Remix)
+2025-12-09 01:44:39.453490 | MP3 OLUŞMADI
+2025-12-09 01:46:38 | PROGRAM BAŞLADI
+2025-12-09 01:46:38 | YouTube giriş başlatıldı
+2025-12-09 01:46:38 | YouTube giriş başarılı
+2025-12-09 01:46:50 | MP3 İNDİRİLMEYE BAŞLADI
+2025-12-09 01:47:02 | MP3 HAZIR
+2025-12-09 01:47:02 | KAPAK OLUŞTURULUYOR: PUMP IT
+2025-12-09 01:47:04 | KAPAK HAZIR
+2025-12-09 01:47:04 | MP4 OLUŞTURULUYOR
+2025-12-09 01:47:07 | MP4 HAZIR
+2025-12-09 01:47:07 | YÜKLEME BAŞLADI: Black Eyed Peas - Pump It (Elexsandom x A K U Arabic Version)
+2025-12-09 01:48:15 | YÜKLEME TAMAM: Black Eyed Peas - Pump It (Elexsandom x A K U Arabic Version)
+2025-12-09 01:48:15 | GEÇİCİ DOSYALAR TEMİZLENDİ
+2025-12-09 01:49:16 | KANALDA VARDI, İŞLENMEDİ: Black Eyed Peas - Pump It (Elexsandom x A K U Arabic Version)
+2025-12-09 01:52:06 | PROGRAM BAŞLADI
+2025-12-09 02:01:07.979185 | PROGRAM BAŞLADI
+2025-12-09 02:01:35.103570 | PROGRAM BAŞLADI
+2025-12-09 02:01:57.449707 | KAPAK OLUŞTURULUYOR: AFRONOM, Dos Rios & Toko Maýo - DXB [Arabic Afro House]
+2025-12-09 02:01:58.265843 | KAPAK HAZIR
+2025-12-09 02:06:20.896999 | PROGRAM BAŞLADI
+2025-12-09 02:06:56.217826 | KAPAK OLUŞTURULUYOR: AFRONOM, Dos Rios & Toko Maýo - DXB [Arabic Afro House]
+2025-12-09 02:06:57.001111 | KAPAK HAZIR: DXB
+2025-12-09 02:08:52.876325 | KAPAK OLUŞTURULUYOR: PitbulI - I Know You Want Me (ATCG Afro House Remix)
+2025-12-09 02:08:53.663463 | KAPAK HAZIR: I KNOW YOU WANT ME
+2025-12-09 02:11:20.025252 | KAPAK OLUŞTURULUYOR: Don Omar - Taboo (Maty DJ Afro House Remix)
+2025-12-09 02:11:20.804154 | KAPAK HAZIR: TABOO
+2025-12-09 02:11:23.774980 | KAPAK OLUŞTURULUYOR: Derya Bedavacı - Seni Seven Kimdi
+2025-12-09 02:11:24.571036 | KAPAK HAZIR: SENI SEVEN KIMDI
+2025-12-09 02:12:16.887822 | PROGRAM BAŞLADI
+2025-12-09 02:12:48.956869 | KAPAK OLUŞTURULUYOR: Derya Bedavacı - Seni Seven Kimdi
+2025-12-09 02:12:49.715972 | KAPAK OLUŞTURULUYOR: Don Omar - Taboo (Maty DJ Afro House Remix)
+2025-12-09 02:12:56.015229 | KAPAK OLUŞTURULUYOR: AFRONOM, Dos Rios & Toko Maýo - DXB [Arabic Afro House]
+2025-12-09 02:17:04.749431 | PROGRAM BAŞLADI
+2025-12-09 02:21:47.688607 | PROGRAM BAŞLADI
+2025-12-09 02:22:22.625607 | KAPAK OLUŞTURULUYOR: ❤️ Paşa Gönül Şarkıları | Sezen Aksu Fotoğraf Çekimi | EY AŞK
+2025-12-09 02:23:05.774400 | PROGRAM BAŞLADI
+2025-12-09 02:23:36.965363 | KAPAK OLUŞTURULUYOR: ❤️ Paşa Gönül Şarkıları | Sezen Aksu Fotoğraf Çekimi | EY AŞK
+2025-12-09 02:33:52.204000 | PROGRAM BAŞLADI
+2025-12-09 02:34:44.986156 | KAPAK OLUŞTURULUYOR: ❤️ Paşa Gönül Şarkıları | Sezen Aksu Fotoğraf Çekimi | EY AŞK
+2025-12-09 02:38:44.188713 | KAPAK OLUŞTURULUYOR: ❤️ Paşa Gönül Şarkıları | Sezen Aksu Fotoğraf Çekimi | EY AŞK
+2025-12-09 02:41:09.231758 | PROGRAM BAŞLADI
+2025-12-09 02:41:20.209503 | KAPAK OLUŞTURULUYOR: Kanye West, Chris Martin - Homecoming (Alex Yav Afro House Remix)
+2025-12-09 02:43:21.682887 | KAPAK OLUŞTURULUYOR: Don Omar - Taboo (Maty DJ Afro House Remix)
+2025-12-09 02:43:27.207901 | KAPAK OLUŞTURULUYOR: Derya Bedavacı - Seni Seven Kimdi
+2025-12-09 02:44:47.453717 | KAPAK OLUŞTURULUYOR: AFRONOM, Dos Rios & Toko Maýo - DXB [Arabic Afro House]
+2025-12-09 02:45:51.790510 | KAPAK OLUŞTURULUYOR: Sefo, Demet Akalın - Yerinde Dur (Official Video)
+2025-12-09 02:47:25.745460 | PROGRAM BAŞLADI
+2025-12-09 12:14:18.082203 | PROGRAM BAŞLADI
+2025-12-09 12:27:37.583440 | PROGRAM BAŞLADI
+2025-12-09 12:29:21.934738 | PROGRAM BAŞLADI
+2025-12-09 12:30:38.307459 | PROGRAM BAŞLADI
+2025-12-09 13:56:46.734905 | PROGRAM BAŞLADI
+2025-12-09 13:57:30.558764 | PROGRAM BAŞLADI
+2025-12-09 14:07:37 | PROGRAM BAŞLADI
+2025-12-09 14:07:46 | YouTube servisi hazır
+2025-12-09 14:08:22 | Playlist modu: kanal_playlist='Latin Afro House 2025 💃🏽', url='https://youtube.com/playlist?list=PLTY7UI_R7kmc0uO6TjCya02Q1VTos9ez0&si=RNxPP9Q4R9Fi34Bd'
+2025-12-09 16:03:38.213240 | HATA: [Errno 32] Broken pipe
+2025-12-09 16:10:48.195141 | HATA: [Errno 32] Broken pipe
+2025-12-09 16:12:06.459591 | HATA: The read operation timed out
+2025-12-09 17:04:22.684816 | HATA: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=snippet&alt=json returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 17:04:39.710235 | HATA: <HttpError 403 when requesting None returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 17:05:00.059449 | HATA: <HttpError 403 when requesting None returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 17:05:18.642401 | HATA: <HttpError 403 when requesting None returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 17:05:37.654696 | HATA: <HttpError 403 when requesting None returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 17:05:53.799804 | HATA: <HttpError 403 when requesting None returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 17:06:13.624072 | HATA: <HttpError 403 when requesting None returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 17:06:34.653919 | HATA: <HttpError 403 when requesting None returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 17:06:47.135085 | HATA: <HttpError 403 when requesting None returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 17:07:02.744061 | HATA: <HttpError 403 when requesting None returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 17:07:23.157027 | HATA: <HttpError 403 when requesting None returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 17:07:41.237457 | HATA: <HttpError 403 when requesting None returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 17:07:58.153338 | HATA: <HttpError 403 when requesting None returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 17:08:16.500545 | HATA: <HttpError 403 when requesting None returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 17:08:29.755740 | HATA: <HttpError 403 when requesting None returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 17:08:51.627748 | HATA: <HttpError 403 when requesting None returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 17:09:08.578245 | HATA: <HttpError 403 when requesting None returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 17:09:28.325617 | HATA: <HttpError 403 when requesting None returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 17:09:44.719309 | HATA: <HttpError 403 when requesting None returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 17:10:02.526878 | HATA: <HttpError 403 when requesting None returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 17:10:20.480292 | HATA: <HttpError 403 when requesting None returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 17:10:42.269831 | HATA: <HttpError 403 when requesting None returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 17:10:53.378567 | HATA: <HttpError 403 when requesting None returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 17:11:06.901147 | HATA: <HttpError 403 when requesting None returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 17:11:40.438657 | HATA: <HttpError 403 when requesting None returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 17:11:59.193283 | HATA: <HttpError 403 when requesting None returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 17:12:21.343514 | HATA: <HttpError 403 when requesting None returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 17:12:37.717681 | HATA: <HttpError 403 when requesting None returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 17:12:58.032353 | HATA: <HttpError 403 when requesting None returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 18:31:59.049464 | HATA: <HttpError 403 when requesting None returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 18:46:40 | PROGRAM BAŞLADI
+2025-12-09 18:46:40 | YouTube AUTH tamamlandı
+2025-12-09 18:46:51 | Video işleniyor: https://www.youtube.com/watch?v=U_PbzGneqdM&pp=ygUfSU5OQSDigJMgSG90IChBZnJvIEhvdXNlIFJlbWl4KQ%3D%3D
+2025-12-09 18:47:12 | Kapak hazır: /Users/batuhankinik/Desktop/YTM_BOT/temp/abd097816c3248ba944987d3e3fde00c_kapak.jpg
+2025-12-09 18:47:21 | MP4 oluşturuldu: /Users/batuhankinik/Desktop/YTM_BOT/temp/a9e3a60ab79e4be6b5964ef79e1268df.mp4
+2025-12-09 18:47:22 | Yükleme başlıyor: Inna - Hot (Noah Mikkelsen Afro House Remix) (Afro House Remix)
+2025-12-09 18:47:23 | YÜKLEME HATA: <HttpError 403 when requesting None returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 18:47:23 | KUYRUK: Inna - Hot (Noah Mikkelsen Afro House Remix) (Afro House Remix) -> /Users/batuhankinik/Desktop/YTM_BOT/temp/a9e3a60ab79e4be6b5964ef79e1268df.mp4
+2025-12-09 18:57:58 | Kuyruktan yükleme başlıyor, adet: 1
+2025-12-09 18:57:59 | Kuyruk yükleme HATA: <HttpError 403 when requesting None returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 19:12:32.183720 | KOTA: duplicate kontrolü atlandı -> <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=contentDetails&mine=true&alt=json returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 19:13:22.538697 | HATA: <HttpError 403 when requesting None returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 19:14:42.683360 | KOTA: duplicate kontrolü atlandı -> <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=contentDetails&mine=true&alt=json returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 19:26:10.538211 | YENI API: duplicate kontrolü atlandı -> <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=contentDetails&mine=true&alt=json returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 19:27:54.571071 | YENI API: duplicate kontrolü atlandı -> <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=contentDetails&mine=true&alt=json returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 19:27:57.314074 | YORUM TARAYICI KAPALI (channel id): <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=id&mine=true&alt=json returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 20:46:40.002942 | YENI API: duplicate kontrolü atlandı -> <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=contentDetails&mine=true&alt=json returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">
+2025-12-09 20:59:12.336176 | YENI API: duplicate kontrolü atlandı -> <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=contentDetails&mine=true&alt=json returned "The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.". Details: "[{'message': 'The request cannot be completed because you have exceeded your <a href="/youtube/v3/getting-started#quota">quota</a>.', 'domain': 'youtube.quota', 'reason': 'quotaExceeded'}]">

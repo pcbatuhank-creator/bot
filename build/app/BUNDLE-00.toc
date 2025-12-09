@@ -1,0 +1,1 @@
+([('app', '/Users/batuhankinik/Desktop/YTM_BOT/dist/app', 'EXECUTABLE')],)
