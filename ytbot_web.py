@@ -1,32 +1,31 @@
-from fastapi import FastAPI, Request, Form, Query
-from fastapi.responses import HTMLResponse, RedirectResponse, JSONResponse
+from fastapi import FastAPI, Request, Form
+from fastapi.responses import HTMLResponse, RedirectResponse
 from fastapi.templating import Jinja2Templates
-import subprocess, threading, os, json, datetime, time
+import subprocess
+import threading
+import os
+import json
+import datetime
+import time
 
 app = FastAPI()
 BASE = os.path.dirname(os.path.abspath(__file__))
 templates = Jinja2Templates(directory="templates")
 
-USERS_FILE = os.path.join(BASE, "users.json")
 LIMIT_FILE = os.path.join(BASE, "daily_limits.json")
-
 DAILY_FREE_LIMIT = 3
 COOLDOWN_SECONDS = 20
 
 bot_running = False
-last_run_time = {}
+last_run_time = {}  # ip -> timestamp
 
-# -----------------------------
-# UTIL
-# -----------------------------
-def load_users():
-    with open(USERS_FILE, encoding="utf-8") as f:
-        return json.load(f)
-
+# ==========================
+#   UTIL
+# ==========================
 def load_limits():
     if not os.path.exists(LIMIT_FILE):
         return {}
-    with open(LIMIT_FILE, encoding="utf-8") as f:
+    with open(LIMIT_FILE, "r", encoding="utf-8") as f:
         return json.load(f)
 
 def save_limits(data):
@@ -36,70 +35,71 @@ def save_limits(data):
 def today():
     return datetime.date.today().isoformat()
 
-# -----------------------------
-# BOT RUN
-# -----------------------------
 def run_bot():
     global bot_running
     bot_running = True
     try:
+        # Burada bot.py çalışıyor (aynı klasörde)
         subprocess.run(["python3", "bot.py"], cwd=BASE)
     finally:
         bot_running = False
 
-# -----------------------------
-# ROUTES
-# -----------------------------
+# ==========================
+#   ANA PANEL (LOGIN YOK)
+# ==========================
 @app.get("/", response_class=HTMLResponse)
-def login_page(request: Request):
-    return templates.TemplateResponse("login.html", {"request": request})
-
-@app.post("/login")
-def login(username: str = Form(...), password: str = Form(...)):
-    users = load_users()
-    if username in users and users[username]["password"] == password:
-        return RedirectResponse(f"/panel?user={username}", status_code=302)
-    return RedirectResponse("/", status_code=302)
-
-@app.get("/panel", response_class=HTMLResponse)
-def panel_page(request: Request, user: str = Query(None)):
-    users = load_users()
-    if user not in users:
-        return RedirectResponse("/")
-
-    plan = users[user].get("plan", "free")
-    return templates.TemplateResponse("panel.html", {
-        "request": request,
-        "username": user,
-        "plan": plan
-    })
-
-# -----------------------------
-# START BOT (LIMIT + SECURITY)
-# -----------------------------
-@app.post("/start")
-def start_bot(request: Request, user: str = Form(...)):
-    global bot_running
-    ip = request.client.host
-
-    users = load_users()
+def home(request: Request):
     limits = load_limits()
-
-    key = f"{user}_{ip}"
+    ip = request.client.host
+    key = ip
     today_key = today()
 
+    used = 0
+    if key in limits and limits[key]["date"] == today_key:
+        used = limits[key]["count"]
+
+    remaining = max(0, DAILY_FREE_LIMIT - used)
+
+    return templates.TemplateResponse(
+        "panel.html",
+        {
+            "request": request,
+            "remaining": remaining,
+            "limit": DAILY_FREE_LIMIT,
+            "ip": ip,
+        },
+    )
+
+# Eski /panel istekleri boşa gitmesin
+@app.get("/panel", response_class=HTMLResponse)
+def panel_redirect():
+    return RedirectResponse("/")
+
+# ==========================
+#   BOT BAŞLAT (FREE + KİLİT)
+# ==========================
+@app.post("/start")
+def start_bot(request: Request):
+    global bot_running
+    ip = request.client.host
+    key = ip
+    today_key = today()
+
+    limits = load_limits()
+
+    # Gün başlangıcı reset
     if key not in limits or limits[key]["date"] != today_key:
         limits[key] = {"count": 0, "date": today_key}
 
-    # ✅ FREE LIMIT
-    if users[user]["plan"] == "free" and limits[key]["count"] >= DAILY_FREE_LIMIT:
-        return {"status": "❌ Günlük FREE limit doldu (3 hak)"}
+    # FREE LİMİT
+    if limits[key]["count"] >= DAILY_FREE_LIMIT:
+        return {"status": f"❌ Günlük FREE limit doldu ({DAILY_FREE_LIMIT} hak)"}
 
-    # ✅ BOT RUNNING LOCK
+    # BOT ZATEN ÇALIŞIYOR MU?
     if bot_running:
         return {"status": "⏳ Bot şu anda zaten çalışıyor"}
 
-    # ✅ FLOOD PROTECTION
+    # FLOOD / SPAM KONTROL
     now = time.time()
     if key in last_run_time and now - last_run_time[key] < COOLDOWN_SECONDS:
         return {"status": f"⏱️ {COOLDOWN_SECONDS} sn sonra tekrar deneyin"}
@@ -108,29 +108,34 @@ def start_bot(request: Request, user: str = Form(...)):
     limits[key]["count"] += 1
     save_limits(limits)
 
-    thread = threading.Thread(target=run_bot, daemon=True)
-    thread.start()
+    # BOT'U ARKA PLAN THREAD'DE ÇALIŞTIR
+    t = threading.Thread(target=run_bot, daemon=True)
+    t.start()
 
     return {"status": "✅ Bot başlatıldı"}
 
-# -----------------------------
-# ADMIN PANEL
-# -----------------------------
+# ==========================
+#   ADMIN PANEL
+# ==========================
+ADMIN_KEY = os.environ.get("SALAMANDRA_ADMIN_KEY", "salamandra123")
+
 @app.get("/admin", response_class=HTMLResponse)
-def admin_panel(request: Request):
-    users = load_users()
+def admin_panel(request: Request, key: str = ""):
+    if key != ADMIN_KEY:
+        # Basit koruma: doğru key yoksa ana sayfaya
+        return RedirectResponse("/")
     limits = load_limits()
-    return templates.TemplateResponse("admin.html", {
-        "request": request,
-        "users": users,
-        "limits": limits
-    })
+    return templates.TemplateResponse(
+        "admin.html",
+        {"request": request, "limits": limits, "limit": DAILY_FREE_LIMIT},
+    )
 
 @app.post("/admin/reset")
-def reset_user(user: str = Form(...)):
+def admin_reset(user_ip: str = Form(...), key: str = Form(...)):
+    if key != ADMIN_KEY:
+        return RedirectResponse("/")
     limits = load_limits()
-    to_delete = [k for k in limits if k.startswith(user + "_")]
-    for k in to_delete:
-        del limits[k]
-    save_limits(limits)
-    return RedirectResponse("/admin", status_code=302)
+    if user_ip in limits:
+        del limits[user_ip]
+        save_limits(limits)
+    return RedirectResponse(f"/admin?key={key}")

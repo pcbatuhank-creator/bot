@@ -1,37 +1,72 @@
 <!DOCTYPE html>
-<html>
+<html lang="tr">
 <head>
 <meta charset="UTF-8">
-<title>Admin</title>
+<title>SALAMANDRA • Admin</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-body { background:black; color:#00ff99; font-family:Arial; padding:40px; }
-table { width:100%; border-collapse:collapse; }
-td, th { border:1px solid #00ff99; padding:8px; }
+body{
+  background:#02030a;
+  color:#eaffff;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  padding:24px;
+}
+h1{
+  font-size:22px;
+  margin-bottom:10px;
+}
+table{
+  width:100%;
+  border-collapse:collapse;
+  margin-top:12px;
+  font-size:13px;
+}
+th,td{
+  border:1px solid #19314a;
+  padding:6px 8px;
+  text-align:left;
+}
+th{background:#050c18;}
+tr:nth-child(even){background:#050814;}
+small{color:#7c96b3;font-size:11px;}
+button{
+  border:none;
+  padding:4px 8px;
+  border-radius:6px;
+  background:#ff4d7a;
+  color:white;
+  font-size:11px;
+  cursor:pointer;
+}
+button:hover{background:#ff698f;}
 </style>
 </head>
 <body>
-
-<h1>👑 ADMIN PANEL</h1>
+<h1>👑 SALAMANDRA Admin Panel</h1>
+<small>Günlük FREE limit: {{ limit }} / IP</small>
 
 <table>
-<tr><th>Kullanıcı</th><th>Paket</th><th>Reset</th></tr>
-
-{% for u in users %}
-<tr>
-<td>{{ u }}</td>
-<td>{{ users[u].plan }}</td>
-<td>
-<form method="post" action="/admin/reset">
-<input type="hidden" name="user" value="{{ u }}">
-<button type="submit">Reset</button>
-</form>
-</td>
-</tr>
-{% endfor %}
+  <tr>
+    <th>IP</th>
+    <th>Bugünkü Kullanım</th>
+    <th>Tarih</th>
+    <th>Reset</th>
+  </tr>
+  {% for ip, info in limits.items() %}
+  <tr>
+    <td>{{ ip }}</td>
+    <td>{{ info.count }}</td>
+    <td>{{ info.date }}</td>
+    <td>
+      <form method="post" action="/admin/reset">
+        <input type="hidden" name="user_ip" value="{{ ip }}">
+        <input type="hidden" name="key" value="salamandra123">
+        <button type="submit">Sıfırla</button>
+      </form>
+    </td>
+  </tr>
+  {% endfor %}
 </table>
-
-<h2>📊 Günlük Kullanım</h2>
-<pre>{{ limits }}</pre>
 
 </body>
 </html>

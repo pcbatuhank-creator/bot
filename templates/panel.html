@@ -1,75 +1,441 @@
 <!DOCTYPE html>
-<html>
+<html lang="tr">
 <head>
 <meta charset="UTF-8">
-<title>Panel</title>
+<title>SALAMANDRA RECORDS • AUTO UPLOADER</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-body {
-  background:black;
-  color:#00ff99;
-  font-family:Arial;
-  text-align:center;
-  padding-top:80px;
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  background:#02030a;
+  color:#eaffff;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  overflow:hidden;
 }
 
-h1 {
-  margin-bottom: 5px;
+/* ARKA PLAN GLITCH GRID */
+.bg-grid{
+  position:fixed;
+  inset:0;
+  background:
+    radial-gradient(circle at 10% 20%, #00ffcc11 0, transparent 50%),
+    radial-gradient(circle at 80% 0%, #ff00ff11 0, transparent 50%),
+    radial-gradient(circle at 0% 80%, #00ccff11 0, transparent 50%);
+  pointer-events:none;
+}
+.bg-grid::before{
+  content:"";
+  position:absolute;
+  inset:-50px;
+  background-image:linear-gradient(#0b1323 1px,transparent 1px),linear-gradient(90deg,#0b1323 1px,transparent 1px);
+  background-size:40px 40px;
+  opacity:.25;
+  animation:moveGrid 30s linear infinite;
+}
+@keyframes moveGrid{
+  from{transform:translate3d(0,0,0)}
+  to{transform:translate3d(-80px,-80px,0)}
 }
 
-.subtitle {
-  font-size: 14px;
-  color: #888;
-  margin-bottom: 30px;
+/* MERKEZ LAYOUT */
+.wrapper{
+  position:relative;
+  height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
 }
 
-.badge {
-  display: inline-block;
-  padding: 4px 10px;
-  border-radius: 999px;
-  border: 1px solid #00ff99;
-  font-size: 12px;
-  margin-left: 8px;
+/* ANA KART */
+.card{
+  width:100%;
+  max-width:960px;
+  background:linear-gradient(135deg,#050816dd,#050912ee);
+  border-radius:24px;
+  padding:28px 26px;
+  border:1px solid #1df2ff33;
+  box-shadow:0 0 40px #00ffc233;
+  display:grid;
+  grid-template-columns:2fr 1.2fr;
+  gap:24px;
+  position:relative;
+  overflow:hidden;
+}
+@media (max-width:800px){
+  .card{grid-template-columns:1fr;height:auto;max-height:none;overflow-y:auto;}
 }
 
-button {
-  padding:15px 40px;
-  font-size:22px;
-  background:#00ff99;
+/* GLITCH LOGO */
+.logo{
+  font-size:26px;
+  font-weight:800;
+  letter-spacing:3px;
+  color:#00ffd0;
+  position:relative;
+  margin-bottom:6px;
+}
+.logo span.glitch{
+  position:relative;
+  display:inline-block;
+  animation:glitch 1.6s infinite;
+}
+.logo span.glitch::before,
+.logo span.glitch::after{
+  content:attr(data-text);
+  position:absolute;
+  left:0;top:0;
+  opacity:0.7;
+}
+.logo span.glitch::before{
+  color:#ff00ff;
+  transform:translate(1px,0);
+  clip-path:polygon(0 0,100% 0,100% 45%,0 50%);
+}
+.logo span.glitch::after{
+  color:#00e1ff;
+  transform:translate(-1px,0);
+  clip-path:polygon(0 55%,100% 60%,100% 100%,0 100%);
+}
+@keyframes glitch{
+  0%,90%{transform:none}
+  91%{transform:skew(-5deg);filter:blur(1px)}
+  93%{transform:skew(3deg);filter:none}
+  96%{transform:translateX(-1px)}
+  99%{transform:translateX(1px)}
+}
+
+/* HEADER LINE */
+.subtitle{
+  font-size:13px;
+  color:#96fff9;
+  opacity:.9;
+  margin-bottom:18px;
+}
+.badge{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  padding:3px 8px;
+  border-radius:999px;
+  background:#041b26;
+  border:1px solid #12ffe855;
+  font-size:11px;
+  text-transform:uppercase;
+  letter-spacing:0.08em;
+  color:#7fffe1;
+}
+
+/* SOL TARAF (AKIŞ) */
+.left{
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+}
+.row{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+}
+.tag{
+  font-size:12px;
+  color:#92b7ff;
+}
+.ip{
+  font-size:11px;
+  color:#6f8899;
+}
+.limit-pill{
+  font-size:12px;
+  padding:4px 10px;
+  border-radius:999px;
+  background:rgba(3,191,101,0.12);
+  border:1px solid #00ff88aa;
+  color:#a9ffdc;
+}
+
+/* XP BAR */
+.xp-block{
+  background:#050b16;
+  border-radius:16px;
+  padding:10px 12px;
+  border:1px solid #132033;
+}
+.xp-label{
+  font-size:12px;
+  color:#9bc6ff;
+  margin-bottom:4px;
+  display:flex;
+  justify-content:space-between;
+}
+.xp-track{
+  width:100%;height:8px;
+  border-radius:999px;
+  background:#020509;
+  overflow:hidden;
+  position:relative;
+}
+.xp-fill{
+  position:absolute;
+  inset:0;
+  width:0%;
+  background:linear-gradient(90deg,#00ffea,#00ff73,#d4ff4d);
+  box-shadow:0 0 16px #00ffc288;
+  transition:width .4s ease;
+}
+
+/* BUTON */
+button#start-btn{
+  margin-top:10px;
+  width:100%;
   border:none;
+  outline:none;
+  padding:11px 0;
+  border-radius:999px;
+  font-weight:600;
+  font-size:14px;
+  text-transform:uppercase;
+  letter-spacing:0.12em;
+  color:#021015;
+  background:linear-gradient(120deg,#00ffc6,#4dff7a);
   cursor:pointer;
+  position:relative;
+  overflow:hidden;
+  box-shadow:0 0 25px #00ffc044;
+}
+button#start-btn::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(120deg,transparent,rgba(255,255,255,.5),transparent);
+  transform:translateX(-100%);
+  transition:transform .6s ease;
+}
+button#start-btn:hover::before{
+  transform:translateX(100%);
+}
+button#start-btn:disabled{
+  opacity:.55;
+  cursor:not-allowed;
+  box-shadow:none;
 }
 
-#durum {
-  margin-top: 20px;
-  font-size: 16px;
+/* SON MESAJ */
+.status{
+  margin-top:10px;
+  font-size:12px;
+  min-height:18px;
+  color:#9cecff;
 }
+
+/* SAĞ TARAF (AI & LOG) */
+.right{
+  border-left:1px solid #101a2e;
+  padding-left:20px;
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+}
+@media (max-width:800px){
+  .right{
+    border-left:none;
+    border-top:1px solid #101a2e;
+    padding-left:0;
+    padding-top:16px;
+  }
+}
+.section-title{
+  font-size:13px;
+  color:#8be1ff;
+  text-transform:uppercase;
+  letter-spacing:0.18em;
+}
+.ai-card{
+  background:#050b16;
+  border-radius:16px;
+  padding:12px 12px;
+  border:1px solid #1b3248;
+  font-size:12px;
+  color:#a7c7ff;
+}
+.ai-pill{
+  display:inline-block;
+  font-size:11px;
+  padding:2px 7px;
+  border-radius:999px;
+  background:#061523;
+  border:1px solid #3fffe0aa;
+  margin-bottom:6px;
+}
+.log-area{
+  background:#010611;
+  border-radius:10px;
+  border:1px solid #1b2838;
+  padding:8px 10px;
+  font-family:"SF Mono","JetBrains Mono",monospace;
+  font-size:11px;
+  color:#7fa2ff;
+  height:170px;
+  overflow-y:auto;
+  white-space:pre-line;
+}
+.log-area::-webkit-scrollbar{width:5px}
+.log-area::-webkit-scrollbar-thumb{background:#1c3559;border-radius:10px;}
+.small{
+  font-size:11px;
+  color:#60728a;
+  margin-top:6px;
+}
+.link-admin{
+  font-size:11px;
+  margin-top:4px;
+  color:#75ffe4;
+  text-decoration:none;
+}
+.link-admin:hover{text-decoration:underline;}
 </style>
 </head>
 <body>
+<div class="bg-grid"></div>
 
-<h1>🚀 SALAMANDRA RECORDS PANEL</h1>
+<div class="wrapper">
+  <div class="card">
+    <div class="left">
+      <div>
+        <div class="badge">SALAMANDRA • AUTO UPLOADER</div>
+        <div class="logo">
+          <span class="glitch" data-text="SALAMANDRA">SALAMANDRA</span>
+          <span style="font-weight:400;color:#54ffe3;">&nbsp;WEB PANEL</span>
+        </div>
+        <div class="subtitle">
+          MP3 → taslak.mp4 → Kapak → YouTube • Tam otomatik akış
+        </div>
+      </div>
 
-<div class="subtitle">
-  Kullanıcı: <strong>{{ username }}</strong>
-  <span class="badge">PAKET: {{ plan|upper }}</span>
+      <div class="row">
+        <div class="tag">🎧 Günlük FREE limitiniz: <b>{{ limit }}</b></div>
+        <div class="limit-pill">
+          Kalan hak: <b id="remaining-span">{{ remaining }}</b>
+        </div>
+      </div>
+      <div class="ip">Bağlantı IP: {{ ip }}</div>
+
+      <div class="xp-block">
+        <div class="xp-label">
+          <span>MP3 İndirme</span>
+          <span id="step1-label">Hazır</span>
+        </div>
+        <div class="xp-track"><div id="xp1" class="xp-fill"></div></div>
+      </div>
+      <div class="xp-block">
+        <div class="xp-label">
+          <span>MP4 Oluşturma</span>
+          <span id="step2-label">Beklemede</span>
+        </div>
+        <div class="xp-track"><div id="xp2" class="xp-fill"></div></div>
+      </div>
+      <div class="xp-block">
+        <div class="xp-label">
+          <span>YouTube Yükleme</span>
+          <span id="step3-label">Beklemede</span>
+        </div>
+        <div class="xp-track"><div id="xp3" class="xp-fill"></div></div>
+      </div>
+
+      <button id="start-btn">BOTU BAŞLAT</button>
+      <div class="status" id="status-line"></div>
+      <div class="small">Bot, sunucu tarafında çalışır. Tarayıcıyı kapatsanız bile işlem devam eder.</div>
+    </div>
+
+    <div class="right">
+      <div>
+        <div class="section-title">AI VIDEO / KAPAK YARDIMCISI</div>
+        <div class="ai-card">
+          <div class="ai-pill">ÜCRETSİZ LOCAL AI</div>
+          Yakında: MP3'ten otomatik sahne & kapak üretebilen gerçek zamanlı
+          <b>AI yardımcı</b>. Şu anda video/kapak üretimi bot.py içindeki
+          klasik pipeline üzerinden çalışıyor.
+          <br><br>
+          İstersen local makinede çalışan LLaMA / benzeri modellerle entegrasyon
+          da ekleyebiliriz (ai.py üzerinden tetikleme).
+        </div>
+      </div>
+
+      <div>
+        <div class="section-title">CANLI LOG</div>
+        <div class="log-area" id="log-box">
+          [INFO] Panel hazır. "BOTU BAŞLAT" tuşu ile akışı başlatabilirsiniz.
+        </div>
+        <a class="link-admin" href="/admin?key=salamandra123" target="_blank">
+          👑 Admin Panel (IP limit kayıtları)
+        </a>
+      </div>
+
+    </div>
+  </div>
 </div>
 
-<button onclick="baslat()">BOTU BAŞLAT</button>
-
-<p id="durum"></p>
-
 <script>
-function baslat() {
-  fetch("/start", { method: "POST" })
-    .then(r => r.json())
-    .then(data => {
-      document.getElementById("durum").innerText = data.status;
-    })
-    .catch(err => {
-      document.getElementById("durum").innerText = "Bir hata oluştu ❌";
-    });
-}
-</script>
+const btn = document.getElementById("start-btn");
+const statusLine = document.getElementById("status-line");
+const remainingSpan = document.getElementById("remaining-span");
+const logBox = document.getElementById("log-box");
 
+const xp1 = document.getElementById("xp1");
+const xp2 = document.getElementById("xp2");
+const xp3 = document.getElementById("xp3");
+
+const step1Label = document.getElementById("step1-label");
+const step2Label = document.getElementById("step2-label");
+const step3Label = document.getElementById("step3-label");
+
+function log(msg){
+  const time = new Date().toLocaleTimeString("tr-TR",{hour12:false});
+  logBox.textContent += "\\n[" + time + "] " + msg;
+  logBox.scrollTop = logBox.scrollHeight;
+}
+
+function animateFlow(){
+  xp1.style.width = "0%";
+  xp2.style.width = "0%";
+  xp3.style.width = "0%";
+  step1Label.textContent = "Başladı";
+  step2Label.textContent = "Beklemede";
+  step3Label.textContent = "Beklemede";
+
+  setTimeout(()=>{xp1.style.width="100%"; log("MP3 indirme tamamlandı (görsel simülasyon).");}, 800);
+  setTimeout(()=>{step2Label.textContent="Başladı"; xp2.style.width="100%"; log("MP4 oluşturma tamamlandı (görsel simülasyon).");}, 1800);
+  setTimeout(()=>{step3Label.textContent="Başladı"; xp3.style.width="100%"; log("YouTube yükleme aşaması (bot.py çalışıyor).");}, 2600);
+}
+
+btn.addEventListener("click", async () => {
+  btn.disabled = true;
+  statusLine.textContent = "⏳ Sunucuda bot başlatılıyor...";
+  log("Bot başlatma isteği gönderildi.");
+  animateFlow();
+
+  try{
+    const res = await fetch("/start", {method:"POST"});
+    const data = await res.json();
+    statusLine.textContent = data.status || "Bilinmeyen cevap";
+
+    if(data.status && data.status.startsWith("✅")){
+      log("Bot başarıyla başlatıldı.");
+      // kalan hakkı bir azalt (görsel)
+      let cur = parseInt(remainingSpan.textContent || "0", 10);
+      if(cur>0) remainingSpan.textContent = cur-1;
+    }else{
+      log("Uyarı: " + data.status);
+    }
+  }catch(e){
+    console.error(e);
+    statusLine.textContent = "❌ Sunucuya ulaşılamadı.";
+    log("HATA: Sunucuya ulaşılamadı.");
+  }finally{
+    setTimeout(()=>{btn.disabled=false;}, 4000);
+  }
+});
+</script>
 </body>
 </html>
